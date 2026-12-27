@@ -91,3 +91,4 @@ Email: `wangqiyao@mail.dlut.edu.cn`.
 
 ## Repositories
 
+- [IPtorch Patent Search MCP & 61-Case Mechanical IPR Benchmark](https://iptorch.com/mechanical-ipr-benchmark) - Free hosted Streamable HTTP MCP server (`https://iptorch.com/mcp/open`, npm/PyPI `iptorch-mcp`) for US (1976+) and EP (1978+) patent retrieval plus an open 61-case decided PTAB mechanical IPR prior-art retrieval benchmark.
